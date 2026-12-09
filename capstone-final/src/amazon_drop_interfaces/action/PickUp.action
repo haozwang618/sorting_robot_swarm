@@ -1,0 +1,6 @@
+string robot_name
+string station_name
+---
+int32 id
+bool success
+---

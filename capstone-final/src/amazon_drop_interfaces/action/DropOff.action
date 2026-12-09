@@ -1,0 +1,5 @@
+string robot_name
+string chut_name
+---
+bool success
+---
